@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Env file
+.env
+
+# Vectorstore & db files
+vectorstore/
+chroma_db/
+db/
+
+# VS Code
+.vscode/
+
+# Docker
+docker-compose.yml
+Dockerfile
+storage/
+tests/
+uploads/
+
